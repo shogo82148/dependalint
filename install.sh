@@ -427,7 +427,13 @@ EMBEDDED_CHECKSUMS="
 0.1.2:dependalint_0.1.2_linux_amd64.tar.gz:689a13a7d92398a17ba29a6cca294d69625549191d7bcb4a481c887fb883f979
 0.1.2:dependalint_0.1.2_linux_arm64.tar.gz:390c3e476dbd142891de0417a2826158c53f7ca3214ab7170dfab8466a4486aa
 0.1.2:dependalint_0.1.2_windows_amd64.zip:a6a59ce5329a04d7e856999ab430830276f4302e30a57e9f5506824558a43658
-0.1.2:dependalint_0.1.2_windows_arm64.zip:1d43ebe38aa1314d6e0377e5e2ae6a31bfe8fbcdeeb88224d3f21cec1581b26e"
+0.1.2:dependalint_0.1.2_windows_arm64.zip:1d43ebe38aa1314d6e0377e5e2ae6a31bfe8fbcdeeb88224d3f21cec1581b26e
+0.1.3:dependalint_0.1.3_darwin_amd64.tar.gz:a031030ca10719c6f186afaf13135dc44f1b2567372bf47ad1c129e0e186161a
+0.1.3:dependalint_0.1.3_darwin_arm64.tar.gz:92db892f3b716ca3591bb2850149cf3907303775106ca86f6d5f9c818138dce1
+0.1.3:dependalint_0.1.3_linux_amd64.tar.gz:9ea769b8f662d2493a398a45e7bbfef84ce809fb6ea6a771c041fa7f1970622d
+0.1.3:dependalint_0.1.3_linux_arm64.tar.gz:1db7ed749da12fcfe073932e604ce823ed14b0dec2eaeeba59831b4f923e82ec
+0.1.3:dependalint_0.1.3_windows_amd64.zip:fa5ae8eb2b3c3d0ac388ef1ec27782822732c1f5c34638d0f9e7753dfb9b4eb8
+0.1.3:dependalint_0.1.3_windows_arm64.zip:dc340de9384f7764f50f85736543af223392b808878b54f4a8eaea5442ac677a"
 
 # Find embedded checksum for a given version and filename
 find_embedded_checksum() {
