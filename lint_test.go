@@ -827,3 +827,29 @@ updates:
 		}
 	}
 }
+
+func TestLintRejectsCommitMessageOnUpdateInMultiEcosystemGroup(t *testing.T) {
+	// Dependabot only accepts commit-message on the multi-ecosystem group
+	// itself, not on the updates that belong to it.
+	config := `version: 2
+multi-ecosystem-groups:
+  docker:
+    schedule:
+      interval: daily
+updates:
+  - package-ecosystem: docker
+    directory: /
+    multi-ecosystem-group: docker
+    patterns: ["*"]
+    commit-message:
+      prefix: fix
+`
+	want := "updates[0].commit-message: is not allowed with multi-ecosystem-group; set it on the multi-ecosystem group instead"
+	ds := Lint(strings.NewReader(config))
+	if len(ds) != 1 || ds[0].String() != want {
+		t.Fatalf("got %#v, want %q", ds, want)
+	}
+	if ds[0].Line != 11 {
+		t.Errorf("line = %d, want 11", ds[0].Line)
+	}
+}
