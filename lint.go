@@ -206,6 +206,9 @@ func (v *validator) update(n *yaml.Node, p string) {
 	}
 	if x := value(n, "commit-message"); x != nil {
 		v.commitMessage(x, p+".commit-message")
+		if value(n, "multi-ecosystem-group") != nil {
+			v.add(keyNode(n, "commit-message"), p+".commit-message", "is not allowed with multi-ecosystem-group; set it on the multi-ecosystem group instead")
+		}
 	}
 	if x := value(n, "pull-request-branch-name"); x != nil {
 		v.branchName(x, p+".pull-request-branch-name")
